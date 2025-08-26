@@ -1,0 +1,166 @@
+@font-face {
+  src: url("assets/fonts/Karla-VariableFont_wght.ttf") format("truetype");
+  font-family: "karla";
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  box-sizing: border-box;
+  height: 100vh;
+  margin: 0;
+  background-color: hsl(148, 38%, 91%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "karla", sans-serif;
+  font-size: 16px;
+}
+
+.card {
+  max-width: 32em;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.8em;
+  padding: 1.5em;
+}
+
+h1 {
+  margin: 0 0 0.8em;
+  color: hsl(187, 24%, 22%);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 1em;
+}
+
+fieldset {
+  border: none;
+}
+
+label,
+p {
+  font-size: 0.85em;
+  color: hsl(187, 24%, 22%);
+  margin: 0;
+}
+
+label:not(.radio label)::after,
+fieldset p::after {
+  content: " *";
+}
+
+input:not([type=radio]):not([type=checkbox]) {
+  max-width: 100%;
+  width: 100%;
+  border: 1px solid hsl(186, 15%, 59%);
+  border-radius: 0.4em;
+  margin-top: 0.6em;
+  padding: 0.8em;
+  box-sizing: border-box;
+}
+
+.radio {
+  border: 1px solid hsl(186, 15%, 59%);
+  border-radius: 0.4em;
+  padding: 0.8em;
+  margin-top: 0.6em;
+}
+
+input[type=radio],
+input[type=checkbox] {
+  width: 0.9em;
+  height: 0.9em;
+  vertical-align: middle;
+  accent-color: hsl(169, 82%, 27%);
+  outline: none;
+  margin: 0;
+  margin-right: 0.5em;
+}
+
+.radio:has(input[type=radio]:checked) {
+  background-color: hsl(148, 38%, 91%);
+  border: 1px solid hsl(169, 82%, 27%);
+}
+
+fieldset:has(input[type=checkbox]) {
+  margin: 1em 0;
+}
+
+label {
+  vertical-align: middle;
+}
+
+textarea,
+button {
+  width: 100%;
+}
+
+textarea {
+  max-width: 100%;
+  min-height: 5em;
+  border-radius: 0.4em;
+  padding: 0.8em;
+  box-sizing: border-box;
+  margin-top: 0.6em;
+}
+
+button {
+  padding: 0.9em 0;
+  font-family: "karla", sans-serif;
+  font-size: 0.85em;
+  border-radius: 0.4em;
+  background-color: hsl(169, 82%, 27%);
+  border: none;
+  color: hsl(0, 0%, 100%);
+}
+
+.error {
+  display: none;
+  font-size: 0.8em;
+  margin: 0.5em 0.1em;
+  color: hsl(0, 66%, 54%);
+}
+
+input:focus {
+  outline: 1px solid hsl(169, 82%, 27%);
+}
+
+textarea:focus {
+  outline: 1px solid hsl(169, 82%, 27%);
+}
+
+input:hover {
+  cursor: pointer;
+}
+
+.success {
+  display: none;
+  margin: auto;
+  max-width: 22em;
+  background: hsl(187, 24%, 22%);
+  border-radius: 0.8em;
+  padding: 1.5em;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.8em;
+}
+
+.heading img {
+  height: 1.2em;
+  width: 1.2em;
+  margin-right: 0.5em;
+}
+
+.heading span {
+  color: hsl(0, 0%, 100%);
+  font-weight: 700;
+}
+
+.success p {
+  color: hsl(148, 38%, 91%);
+}
